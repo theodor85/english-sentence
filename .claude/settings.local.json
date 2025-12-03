@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm create:*)",
+      "Bash(node --version:*)",
+      "Bash(export PATH=\"$HOME/.local/share/nvm/v22.19.0/bin/:$PATH\")",
+      "Bash(pnpm --version:*)",
+      "Bash(pnpm install:*)",
+      "Bash(pnpm run dev)",
+      "Bash(pnpm run build:*)",
+      "Bash(tree:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
